@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Daily</title>
+    <link>https://example.com/ai</link>
+    <item>
+      <title>New open agent framework released</title>
+      <description>An open-source agent framework for building LLM agents lands today.</description>
+      <link>https://example.com/ai/agent-framework</link>
+      <pubDate>Sun, 21 Jun 2026 09:00:00 +0000</pubDate>
+      <category>agents</category>
+    </item>
+    <item>
+      <title>Vision model sets new image benchmark</title>
+      <description>A vision model beats the prior image recognition benchmark by a wide margin.</description>
+      <link>https://example.com/ai/vision-benchmark</link>
+      <pubDate>Sat, 20 Jun 2026 12:00:00 +0000</pubDate>
+      <category>vision</category>
+    </item>
+  </channel>
+</rss>

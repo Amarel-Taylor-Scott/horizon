@@ -1,0 +1,5 @@
+[
+  {"title": "Open agent framework hits 1.0", "summary": "The popular open agent framework reaches a stable 1.0 release.", "link": "https://example.com/agent-1-0", "source": "AI Daily", "published": "2026-06-21T10:00:00Z", "tags": ["agents"]},
+  {"title": "Vision benchmark leaderboard shuffles", "summary": "A new vision model tops the image benchmark leaderboard.", "link": "https://example.com/vision-leaderboard", "source": "AI Daily", "published": "2026-06-20T11:00:00Z", "tags": ["vision"]},
+  {"title": "Robotics startup raises funding", "summary": "A robotics startup raises a round to scale warehouse robot arms.", "link": "https://example.org/robotics-funding", "source": "Robotics Weekly", "published": "2026-06-18T09:00:00Z", "tags": ["robotics"]}
+]

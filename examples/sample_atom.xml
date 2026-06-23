@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Robotics Weekly</title>
+  <link href="https://example.org/robotics" rel="alternate"/>
+  <entry>
+    <title>Robot arm learns to sort packages</title>
+    <summary>A robot arm learns package sorting in simulation, a milestone for warehouse robotics.</summary>
+    <link href="https://example.org/robotics/package-sorting" rel="alternate"/>
+    <updated>2026-06-21T15:30:00Z</updated>
+    <category term="robotics"/>
+  </entry>
+  <entry>
+    <title>New agent benchmark for robotics tasks</title>
+    <summary>An agent benchmark evaluates robotics planning across many tasks.</summary>
+    <link href="https://example.org/robotics/agent-benchmark" rel="alternate"/>
+    <updated>2026-06-19T08:00:00Z</updated>
+    <category term="agents"/>
+  </entry>
+</feed>

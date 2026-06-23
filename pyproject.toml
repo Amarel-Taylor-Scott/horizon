@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horizon-radar"
+version = "0.1.0"
+description = "An AI news-radar — turn RSS/Atom feeds into a ranked, topic-clustered Markdown daily briefing. Pure-stdlib core, optional live fetching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["news", "rss", "atom", "briefing", "digest", "radar", "ai"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fetch = []  # live fetching uses stdlib urllib; this extra just makes intent explicit
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/horizon"
+
+[project.scripts]
+horizon = "horizon_radar.cli:main"
+
+[tool.setuptools]
+packages = ["horizon_radar"]

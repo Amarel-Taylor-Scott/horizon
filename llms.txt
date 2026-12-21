@@ -1,0 +1,20 @@
+# horizon
+
+> Pure-stdlib RSS/Atom feed radar (`horizon_radar`) that deduplicates, ranks by interest keywords and batch-relative recency, clusters topics, and renders Markdown or JSON briefings.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `horizon brief --feed <xml>|--items <json>|--feeds <txt> [--interests ...] [--out FILE]`
+- Python: `from horizon_radar import parse_feed, build, to_markdown`
+
+## Ecosystem and Calibration
+
+- Pairs deterministic feed digests with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when ingesting external signals into a Multi-Silo Org Brain.
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader

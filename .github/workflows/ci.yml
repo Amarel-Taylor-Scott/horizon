@@ -21,9 +21,9 @@ jobs:
           pip install -e ".[dev]"
       - name: CLI smoke
         run: |
-          horizon version
-          horizon brief --feed examples/sample_atom.xml --interests agent,robot
-          horizon brief --items examples/items.json --json > /dev/null
+          feedbrief version
+          feedbrief brief --feed examples/sample_atom.xml --interests agent,robot
+          feedbrief brief --items examples/items.json --json > /dev/null
       - name: Tests
         run: pytest -q
       - name: Lint (non-blocking)

@@ -38,7 +38,7 @@ def build(items: list[NewsItem], *, interests: tuple[str, ...] = (),
 
 def to_markdown(b: Briefing, *, summarizer: Optional[Summarizer] = None) -> str:
     out: list[str] = []
-    out.append(f"# 📡 {b.title}\n")
+    out.append(f"# {b.title}\n")
     out.append(f"{b.total} stories across {len(b.topics)} topics.\n")
     for t in b.topics:
         out.append(f"## {t.label} ({len(t.items)})\n")

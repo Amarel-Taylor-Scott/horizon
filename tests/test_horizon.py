@@ -70,7 +70,7 @@ def test_build_and_render():
     b = build(items, interests=("agent", "vision"), max_per_topic=3, title="Test brief")
     assert b.total == len(dedupe(items))
     md = to_markdown(b)
-    assert "# 📡 Test brief" in md
+    assert "# Test brief" in md
     assert "## " in md  # at least one topic header
     assert "](http" in md  # links rendered
     data = json.loads(to_json(b))

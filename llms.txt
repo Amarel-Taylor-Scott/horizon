@@ -1,16 +1,16 @@
-# horizon
+# feedbrief
 
-> Pure-stdlib RSS/Atom feed radar (`horizon_radar`) that deduplicates, ranks by interest keywords and batch-relative recency, clusters topics, and renders Markdown or JSON briefings.
+> Pure-stdlib RSS/Atom feed reader (`horizon_radar`) that deduplicates, ranks by interest keywords and batch-relative recency, clusters topics, and renders Markdown or JSON briefings.
 
 ## Primary Files
 
-- README: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/README.md
-- Agent Skill: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/SKILL.md
-- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/horizon/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+- README: https://github.com/Amarel-Taylor-Scott/feedbrief/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/feedbrief/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/feedbrief/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
 
 ## CLI and Library API
 
-- CLI: `horizon brief --feed <xml>|--items <json>|--feeds <txt> [--interests ...] [--out FILE]`
+- CLI: `feedbrief brief --feed <xml>|--items <json>|--feeds <txt> [--interests ...] [--out FILE]`
 - Python: `from horizon_radar import parse_feed, build, to_markdown`
 
 ## Ecosystem and Calibration

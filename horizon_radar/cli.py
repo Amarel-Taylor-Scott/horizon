@@ -1,4 +1,4 @@
-"""horizon CLI — build an AI news-radar daily briefing."""
+"""feedbrief CLI: build a daily briefing from feeds."""
 
 from __future__ import annotations
 
@@ -44,13 +44,13 @@ def cmd_brief(args: argparse.Namespace) -> int:
 
 
 def cmd_version(_: argparse.Namespace) -> int:
-    print(f"horizon {__version__}")
+    print(f"feedbrief {__version__}")
     return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="horizon",
-                                description="AI news-radar — turn feeds into a ranked, clustered daily briefing")
+    p = argparse.ArgumentParser(prog="feedbrief",
+                                description="Turn feeds into a ranked, clustered daily briefing")
     p.add_argument("-V", "--version", action="version", version=f"%(prog)s {__version__}")
     sub = p.add_subparsers(dest="command")
 

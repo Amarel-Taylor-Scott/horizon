@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "horizon-radar"
+name = "feedbrief"
 version = "0.1.0"
-description = "An AI news-radar — turn RSS/Atom feeds into a ranked, topic-clustered Markdown daily briefing. Pure-stdlib core, optional live fetching."
+description = "Reads RSS/Atom feeds, ranks the stories, groups them into topics and writes a daily briefing in Markdown or JSON. Pure-stdlib core, optional live fetching."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -25,10 +25,10 @@ fetch = []  # live fetching uses stdlib urllib; this extra just makes intent exp
 dev = ["pytest>=8.0", "ruff>=0.6"]
 
 [project.urls]
-Repository = "https://github.com/Amarel-Taylor-Scott/horizon"
+Repository = "https://github.com/Amarel-Taylor-Scott/feedbrief"
 
 [project.scripts]
-horizon = "horizon_radar.cli:main"
+feedbrief = "horizon_radar.cli:main"
 
 [tool.setuptools]
 packages = ["horizon_radar"]

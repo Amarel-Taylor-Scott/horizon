@@ -1,14 +1,14 @@
-# 📡 horizon
+# feedbrief
 
-[![CI](https://github.com/Amarel-Taylor-Scott/horizon/actions/workflows/ci.yml/badge.svg)](https://github.com/Amarel-Taylor-Scott/horizon/actions/workflows/ci.yml)
+[![CI](https://github.com/Amarel-Taylor-Scott/feedbrief/actions/workflows/ci.yml/badge.svg)](https://github.com/Amarel-Taylor-Scott/feedbrief/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Your own AI news-radar — turn feeds into a ranked, topic-clustered daily briefing.**
+`feedbrief` reads RSS and Atom feeds (or a saved items file), ranks the stories
+by how new they are and by your interest words, groups them into topics, and
+writes a daily briefing in Markdown or JSON.
 
-`horizon` reads RSS/Atom feeds (or an offline items file), **dedupes**, **ranks**
-by recency + your interest keywords, **clusters** stories into topics, and renders
-a clean Markdown (or JSON) **daily briefing**.
+The command is `feedbrief`. The Python import name is still `horizon_radar`.
 
 The core — XML parsing, ranking, clustering, rendering — is **pure-stdlib and
 fully offline**. Recency is computed *relative to the batch*, so results are
@@ -25,19 +25,19 @@ pip install -e '.[fetch]'         # live fetching (stdlib urllib; extra makes in
 
 ```bash
 # Offline from a saved feed XML:
-horizon brief --feed feed.xml --interests agent,robotics,vision --title "AI Radar"
+feedbrief brief --feed feed.xml --interests agent,robotics,vision --title "AI Radar"
 
 # Offline from an items.json ([{title, summary, link, source, published, tags}]):
-horizon brief --items items.json --top 20 --max-per-topic 5
+feedbrief brief --items items.json --top 20 --max-per-topic 5
 
 # Live, from a list of feed URLs (one per line, '#' comments ok):
-horizon brief --feeds feeds.txt --interests llm,health --out briefing.md
+feedbrief brief --feeds feeds.txt --interests llm,health --out briefing.md
 ```
 
-Example (`horizon brief --feed examples/sample_atom.xml --interests agent,robot`):
+Example (`feedbrief brief --feed examples/sample_atom.xml --interests agent,robot`):
 
 ```markdown
-# 📡 AI Radar
+# Daily briefing
 2 stories across 1 topics.
 
 ## Robotics (2)
@@ -76,9 +76,16 @@ print(to_markdown(brief, summarizer=summarizer))   # deterministic core, optiona
 
 ## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
 
-- **Continuous calibration**: Pair `horizon`'s deterministic keyword-and-recency briefing scores with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when surfacing high-signal topics into team workflows.
+- **Continuous calibration**: Pair `feedbrief`'s deterministic keyword-and-recency briefing scores with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when surfacing high-signal topics into team workflows.
 - **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Index recurring `horizon` briefings alongside internal docs and code in [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Index recurring `feedbrief` briefings alongside internal docs and code in [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+
+## Related project
+
+This project was first published under the name horizon.
+[Horizon](https://github.com/Thysrael/Horizon) by Thysrael is an AI news radar
+with that name. This is a separate, smaller program with its own code. It is not
+affiliated with or endorsed by that project.
 
 ## License
 
